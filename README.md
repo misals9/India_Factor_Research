@@ -23,9 +23,6 @@ The study tests five factors (size, value, momentum, quality and idiosyncratic v
 
 ## Double sorts from saved workbook (no rerun)
 
-The following are pulled directly from:
-`/Users/misal1/Downloads/Prowess_data/Factor Research/data/output/PortfolioSorts_Oct2026_MomFix/Portfolio_Sorts_Complete_v2.xlsx`.
-
 ### Fama-French 2x3 double sorts
 
 Source sheet: `FF_2x3_Summary` (282 months).
