@@ -15,7 +15,7 @@ The study tests five factors (size, value, momentum, quality and idiosyncratic v
 | Quality (QMJ) | 0.13 (0.42) | 0.11 (0.56) | −0.09\* (−1.71) | 0.10\*\* (2.22) |
 | Idiosyncratic volatility (IVOL) | −0.59 (−1.28) | −2.05\*\*\* (−5.43) | 1.10\*\*\* (7.30) | 0.28\*\* (1.98) |
 
-*Double-sort results will be added after the corrected rerun.*
+
 <!-- HEADLINE:END -->
 
 *Percent per month, with Newey-West t-statistics (6 lags) in parentheses. \*\*\*, \*\*, \*: significant at 1%, 5%, 10%.*
