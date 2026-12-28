@@ -14,14 +14,43 @@ The study tests five factors (size, value, momentum, quality and idiosyncratic v
 | Momentum (WML) | 0.63 (1.43) | 1.11\*\*\* (3.29) | 0.31\*\*\* (2.80) | 0.39\*\*\* (4.21) |
 | Quality (QMJ) | 0.13 (0.42) | 0.11 (0.56) | −0.09\* (−1.71) | 0.10\*\* (2.22) |
 | Idiosyncratic volatility (IVOL) | −0.59 (−1.28) | −2.05\*\*\* (−5.43) | 1.10\*\*\* (7.30) | 0.28\*\* (1.98) |
-
-
 <!-- HEADLINE:END -->
 
 *Percent per month, with Newey-West t-statistics (6 lags) in parentheses. \*\*\*, \*\*, \*: significant at 1%, 5%, 10%.*
 
 - **How to read the signs:** IVOL is long low-volatility stocks, so a negative sort value means high-volatility stocks earned more. For size, a negative Fama-MacBeth slope means small stocks earned more.
 - **Fama-MacBeth columns** show the change in next month's return for a one-standard-deviation increase in the characteristic.
+
+## Double sorts from saved workbook (no rerun)
+
+The following are pulled directly from:
+`/Users/misal1/Downloads/Prowess_data/Factor Research/data/output/PortfolioSorts_Oct2026_MomFix/Portfolio_Sorts_Complete_v2.xlsx`.
+
+### Fama-French 2x3 double sorts
+
+Source sheet: `FF_2x3_Summary` (282 months).
+
+| Factor | Premium (%/mo) | Newey-West t-stat |
+|---|---:|---:|
+| Size (SMB) | 1.57%*** | (5.02) |
+| Value (HML) | 0.28% | (0.92) |
+| Momentum (WML) | 1.18%*** | (3.02) |
+| Quality (QMJ) | −0.11% | (−0.58) |
+| Idiosyncratic volatility (IVOL) | −3.14%*** | (−6.48) |
+
+### 5x5 independent double sorts (aggregate premium)
+
+Source sheet: `5x5_Aggregate_Summary` (282 months). Aggregate premium is the average factor spread across size quintiles each month.
+
+| Factor | Premium (%/mo) | Newey-West t-stat |
+|---|---:|---:|
+| Size (SMB) | 2.01%*** | (5.31) |
+| Value (B/M, HML proxy) | −0.17% | (−0.49) |
+| Momentum (Mom, WML proxy) | 1.42%*** | (3.12) |
+| Quality (GP, QMJ proxy) | −0.29% | (−1.28) |
+| Idiosyncratic volatility (IVOL) | −3.44%*** | (−6.74) |
+
+***, **, * denote significance at 1%, 5%, 10% based on reported p-values.
 
 ![Growth of Rs 1 in each factor](results/figures/cumulative_factor_returns.png)
 
