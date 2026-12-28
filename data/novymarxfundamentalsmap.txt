@@ -1,0 +1,11 @@
+sa_finance1_cocode|Company code|Code
+sa_company_name|Name|Text
+sa_finance1_year|Year|Date
+sa_ann_rep_months|Months|Mths
+sa_fs_format|AR Format|Text
+sa_industrial_sales|Industrial sales|Rs. Million ; Non-annualised
+sa_rawmat_stores_spares|Raw materials, stores & spares|Rs. Million ; Non-annualised
+sa_packaging|Packaging and packing expenses|Rs. Million ; Non-annualised
+sa_purchase_fg|Purchase of finished goods|Rs. Million ; Non-annualised
+sa_power_fuel_water_charges|Power, fuel (including wheeling charges paid by electricity companies) & water charges|Rs. Million ; Non-annualised
+sa_total_assets|Total assets|Rs. Million

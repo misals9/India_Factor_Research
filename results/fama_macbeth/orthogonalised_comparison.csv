@@ -1,0 +1,10 @@
+Variable,Original Coef,Original t-stat,Orig Sig,Orthogonalized Coef,Orthogonalized t-stat,Orth Sig
+Intercept,0.0265317,4.07258,***,0.0265317,4.07258,***
+Size (ln ME),-0.00870089,-6.618,***,-0.0122543,-8.1973,***
+Book-to-Market⊥,0.00394672,3.44161,***,0.00351347,3.44233,***
+Momentum (12-1),0.00385884,4.21367,***,0.00385884,4.21367,***
+Gross Profitability,0.0010294,2.2211,**,0.0010294,2.2211,**
+Idio. Volatility⊥,0.00281236,1.97942,**,0.00211296,2.00653,**
+R² (%),3.69955,,,3.69955,,
+Avg. N per month,1353.9,,,1353.9,,
+N Months,281,,,281,,

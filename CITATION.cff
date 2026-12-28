@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite this repository and state the version or commit you used."
+title: "India Factor Research: code and results for factor premia in Indian equities"
+type: software
+authors:
+  - family-names: Singh
+    given-names: Misal
+    affiliation: "Indian Institute of Technology Bombay"
+repository-code: "https://github.com/misals9/India_Factor_Research"
+url: "https://github.com/misals9/India_Factor_Research"
+abstract: >-
+  Code, data definitions and aggregate results for an empirical study of size,
+  value, momentum, quality and idiosyncratic volatility premia in Indian equities
+  from September 2001 to February 2025, using portfolio sorts, double sorts and
+  Fama-MacBeth regressions. The firm-level data are from CMIE Prowess dx and are
+  not included.
+keywords:
+  - asset pricing
+  - factor investing
+  - Indian equities
+  - Fama-MacBeth
+  - portfolio sorts
+license: PolyForm-Noncommercial-1.0.0
+references:
+  - type: report
+    title: "Four factor model in Indian equities market"
+    authors:
+      - family-names: Agarwalla
+        given-names: "Sobhesh Kumar"
+      - family-names: Jacob
+        given-names: Joshy
+      - family-names: Varma
+        given-names: "Jayanth R."
+    year: 2013
+    number: "2013-09-05"
+    institution:
+      name: "Indian Institute of Management, Ahmedabad"
+    url: "https://faculty.iima.ac.in/~iffm/Indian-Fama-French-Momentum/"
+    notes: "Source of the risk-free rate"

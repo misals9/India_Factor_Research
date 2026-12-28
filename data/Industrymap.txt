@@ -1,0 +1,7 @@
+co_code|Prowess company code|Code
+company_name|Prowess company name|Text
+co_industry_gp_code|Industry group code|Code
+co_industry_name|Industry name|Text
+co_nic_code|NIC tree code|Code
+nic_prod_code|NIC code|Code
+nic_name|NIC name|Text

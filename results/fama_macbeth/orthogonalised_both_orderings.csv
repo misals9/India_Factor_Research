@@ -1,0 +1,13 @@
+Variable,Mean Coef,t-stat (NW),p-value,% Positive,Model,Avg R²,Avg N,N Months
+Intercept,0.0265317,4.07258,4.64956e-05,64.4128,Orthogonalized (Size First),0.0369955,1353.9,281
+log_size,-0.0122543,-8.1973,2.45839e-16,27.4021,Orthogonalized (Size First),0.0369955,1353.9,281
+BM⊥ (orth to Size),0.00351347,3.44233,0.000576736,56.2278,Orthogonalized (Size First),0.0369955,1353.9,281
+momentum,0.00385884,4.21367,2.51249e-05,70.1068,Orthogonalized (Size First),0.0369955,1353.9,281
+gp,0.0010294,2.2211,0.0263445,54.8043,Orthogonalized (Size First),0.0369955,1353.9,281
+IVOL⊥ (orth to Size),0.00211296,2.00653,0.0447994,52.669,Orthogonalized (Size First),0.0369955,1353.9,281
+Intercept,0.0265317,4.07258,4.64956e-05,64.4128,Orthogonalized (BM First),0.0369955,1353.9,281
+Size⊥ (orth to BM),-0.00785045,-6.61824,3.63508e-11,28.8256,Orthogonalized (BM First),0.0369955,1353.9,281
+bm,0.0084669,5.79842,6.6941e-09,65.4804,Orthogonalized (BM First),0.0369955,1353.9,281
+momentum,0.00385884,4.21367,2.51249e-05,70.1068,Orthogonalized (BM First),0.0369955,1353.9,281
+gp,0.0010294,2.2211,0.0263445,54.8043,Orthogonalized (BM First),0.0369955,1353.9,281
+IVOL⊥ (orth to BM),0.00259903,1.95374,0.050732,52.669,Orthogonalized (BM First),0.0369955,1353.9,281

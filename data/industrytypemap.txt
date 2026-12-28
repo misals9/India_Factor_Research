@@ -1,0 +1,3 @@
+co_code|Prowess company code|Code
+company_name|Prowess company name|Text
+co_industry_type|Industry type|Code

@@ -1,0 +1,6 @@
+co_code|Prowess company code|Code
+company_name|Prowess company name|Text
+nse_first_traded_date|First trading date on NSE|Date
+nse_delist_date|Delisting date on NSE|Date
+bse_first_traded_date|First trading date on BSE|Date
+bse_delist_date|Delisting date on BSE|Date

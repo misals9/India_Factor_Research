@@ -1,0 +1,5 @@
+Target Variable,Orthogonalized Against,Orthogonalized Column,Mean R²,Mean Coefficient,Std Coefficient,N Months,Ordering
+bm,log_size,bm_orth,0.167388,-0.235575,0.138226,282,Size First
+ivol,log_size,ivol_orth,0.43067,-0.0555118,0.026361,282,Size First
+log_size,bm,log_size_orth,0.167388,-0.908255,0.444131,282,BM First
+ivol,bm,ivol_orth,0.0620221,0.0377962,0.0234916,282,BM First

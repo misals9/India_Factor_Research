@@ -1,0 +1,13 @@
+co_code|Prowess company code|Code
+company_name|Prowess company name|Text
+co_stkdate|Company Trading Date|Date
+bse_closing_price|BSE closing price|Indian Rupee
+bse_returns|BSE returns|Times
+bse_traded_val|BSE turnover|Rs. Million
+bse_no_of_trans|BSE number of transactions|Nos.
+bse_market_cap|BSE market capitalisation|Rs. Million
+nse_closing_price|NSE closing price|Indian Rupee
+nse_returns|NSE returns|Times
+nse_traded_val|NSE turnover|Rs. Million
+nse_no_of_trans|NSE number of transactions|Nos.
+nse_market_cap|NSE market capitalisation|Rs. Million

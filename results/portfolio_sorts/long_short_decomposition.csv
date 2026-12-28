@@ -1,0 +1,6 @@
+Factor,Long Leg,Long Return (%/mo),Long Excess (%/mo),Long t-stat,Short Leg,Short Return (%/mo),Short Excess (%/mo),Short t-stat,Premium (%/mo)
+SMB,Small (Q1),2.51,2.004,2.91***,Large (Q5),1.5,0.994,2.39**,1.01
+HML,High B/M (Q5),2.21,1.703,2.66***,Low B/M (Q1),1.364,0.858,2.12**,0.846
+WML,Winners (Q5),2.186,1.68,3.15***,Losers (Q1),1.556,1.05,1.72*,0.63
+QMJ,High GP/A (Q5),1.786,1.28,3.06***,Low GP/A (Q1),1.658,1.151,2.14**,0.128
+IVOL,Low IVOL (Q1),1.542,1.036,2.88***,High IVOL (Q5),2.137,1.631,2.29**,-0.595

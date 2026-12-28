@@ -1,0 +1,9 @@
+sa_finance1_cocode|Company code|Code
+sa_company_name|Name|Text
+sa_finance1_year|Year|Date
+sa_ann_rep_months|Months|Mths
+sa_fs_format|AR Format|Text
+sa_pbdita|PBDITA|Rs. Million ; Non-annualised
+sa_pat_net_of_pe_pc_avg_networth|Return on net worth|(%)
+sa_total_capital|Total capital|Rs. Million
+sa_resv|Reserves and funds|Rs. Million

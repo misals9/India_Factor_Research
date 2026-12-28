@@ -1,0 +1,10 @@
+Step,Filter,Observations,Unique_Stocks,Obs_Retained_Pct,Obs_Removed,Obs_Removed_Pct,Delist_Adjustments,Delist_Return
+0,Initial (Raw Data),958469,7130,100,0,0,,
+1,Trading days ≥15,761926,6656,79.49,196543,20.51,,
+2,Price ≥Rs 5,676029,6525,70.53,282440,29.47,,
+3,Exclude financials,570907,5292,59.56,387562,40.44,,
+4,Market cap > 0,570860,5292,59.56,387609,40.44,,
+5,Market cap ≥10th pctl,513927,5056,53.62,444542,46.38,,
+6,IPO filter (6 months),504658,4865,52.65,453811,47.35,,
+7,Book Value > 0,489449,4781,51.07,469020,48.93,,
+Final,FINAL (After all filters),489449,4781,51.07,469020,48.93,136,-0.3

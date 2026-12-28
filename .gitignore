@@ -1,0 +1,17 @@
+# Licensed or generated data: never commit
+data/raw/
+data/synthetic/
+output/
+*.xlsx
+*.xls
+*.dta
+*.parquet
+*.pkl
+*data.txt
+nsebsedelistingdates.txt
+Industrytype_1_for_nonfinancials.txt
+
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
